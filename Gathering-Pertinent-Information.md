@@ -2,4 +2,5 @@
 ##  Mechanincal Clock
 | Sl.No| Electronics Components| Mechanical Components| Mechanism | Link|
 |------|-----------------------|----------------------|-----------|-----|
-|01|
+|01|Inductor, Arduino, 1kΩ resistors*2|Gear, Small gear with magnet inside it, clock plastic body, clock hands||https://www.youtube.com/watch?v=SKnd9F2oT_s|
+|02|
