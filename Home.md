@@ -1,2 +1,2 @@
-## Welcome to the Repo07 wiki!
+## WELCOME TO TEAM-7.
 ## Electromechanical clock
